@@ -1,0 +1,10 @@
+## Build artifacts
+bin/
+obj/
+*.user
+.vs/
+*.suo
+
+## RobotStudio artifacts
+*.rsp
+*.rstag
